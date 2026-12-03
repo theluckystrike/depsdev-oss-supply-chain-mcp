@@ -1,0 +1,56 @@
+{
+  "name": "depsdev-oss-supply-chain-mcp",
+  "version": "1.0.0",
+  "description": "Live Google Open Source Insights (deps.dev) API over MCP for package metadata, version advisories, dependency graphs, OpenSSF Scorecard ratings, and vulnerability lookups.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/depsdev-oss-supply-chain-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/depsdev-oss-supply-chain-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/depsdev-oss-supply-chain-mcp/",
+  "bin": {
+    "depsdev-oss-supply-chain-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "deps-dev",
+    "open-source-insights",
+    "supply-chain-security",
+    "openssf-scorecard",
+    "sbom",
+    "dependencies",
+    "vulnerabilities",
+    "advisories",
+    "cloudflare-workers"
+  ]
+}
